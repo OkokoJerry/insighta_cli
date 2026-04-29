@@ -3,7 +3,7 @@
 const os   = require('os');
 const path = require('path');
 const fs   = require('fs');
-
+require('dotenv').config();
 const CREDS_DIR  = path.join(os.homedir(), '.insighta');
 const CREDS_FILE = path.join(CREDS_DIR, 'credentials.json');
 const BASE_URL   = process.env.INSIGHTA_API || 'https://insighta-backend-ten.vercel.app';
